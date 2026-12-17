@@ -1,16 +1,4 @@
-name: Friends Attendance - Auto Build APK
 
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-
-permissions:
-  contents: read
-
-jobs:
-  build-android:
-    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
